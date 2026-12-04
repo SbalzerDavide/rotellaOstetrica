@@ -8,7 +8,7 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 - ✅ Manifesto privacy (`PrivacyInfo.xcprivacy`) e dichiarazione sulla crittografia nella build
 - ✅ Avviso "strumento informativo" nell'app (linea guida 1.4.1 per le app mediche)
 - ✅ Build **1.0 (2)** caricata, senza pubblicità
-- 👤 Build **1.0 (3)** con pubblicità (ID AdMob reali già impostati): da archiviare e caricare
+- ✅ Build **1.0 (3)** con pubblicità caricata il 5 dicembre 2026
 
 ## 2. Privacy policy e pagina di supporto
 - ✅ Pagine pronte in `docs/` (`index.html` supporto, `privacy.html` privacy), in italiano e inglese
@@ -52,6 +52,8 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
   ```bash
   xcodebuild -project ios/RotellaOstetrica.xcodeproj -scheme RotellaOstetrica -configuration Release \
     -destination 'generic/platform=iOS' -archivePath ios/build/RotellaOstetrica.xcarchive CODE_SIGNING_ALLOWED=NO archive
+  # i framework di Google restano con una firma ad hoc che l'export non sostituisce: va tolta
+  for f in ios/build/RotellaOstetrica.xcarchive/Products/Applications/RotellaOstetrica.app/Frameworks/*.framework; do codesign --remove-signature "$f"; done
   xcodebuild -exportArchive -archivePath ios/build/RotellaOstetrica.xcarchive -exportPath ios/build/upload \
     -exportOptionsPlist ios/AppStore/UploadOptions.plist -allowProvisioningUpdates
   ```
