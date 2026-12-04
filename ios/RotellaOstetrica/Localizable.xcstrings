@@ -3,10 +3,34 @@
   "strings": {
     "%lld settimane e %lld giorni": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld Wochen und %2$lld Tage"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld weeks and %2$lld days"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld semanas y %2$lld días"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld semaines et %2$lld jours"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld semanas e %2$lld dias"
           }
         }
       }
@@ -16,300 +40,1020 @@
     },
     "1° trimestre": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Trimester"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "1st trimester"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1.er trimestre"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1er trimestre"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1º trimestre"
           }
         }
       }
     },
     "2° trimestre": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Trimester"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "2nd trimester"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2.º trimestre"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2e trimestre"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2º trimestre"
           }
         }
       }
     },
     "3° trimestre": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. Trimester"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "3rd trimester"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3.er trimestre"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3e trimestre"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3º trimestre"
           }
         }
       }
     },
     "40 sett.": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "40 SSW"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "40 wks"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "40 sem."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "40 sem."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "40 sem."
           }
         }
       }
     },
     "Azzera": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zurücksetzen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Reset"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réinitialiser"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redefinir"
           }
         }
       }
     },
     "Azzerare i dati della gravidanza?": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwangerschaftsdaten zurücksetzen?"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Reset pregnancy data?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Restablecer los datos del embarazo?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réinitialiser les données de grossesse ?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redefinir os dados da gravidez?"
           }
         }
       }
     },
     "Calcoli": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berechnungen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Calculations"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cálculos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calculs"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cálculos"
           }
         }
       }
     },
     "Calcolo basato sulla regola di Naegele (ultima mestruazione + 280 giorni). Strumento informativo: non sostituisce la valutazione di un medico o di un'ostetrica.": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berechnung nach der Naegele-Regel (letzte Periode + 280 Tage). Nur zur Information: ersetzt nicht die Beurteilung durch eine Ärztin, einen Arzt oder eine Hebamme."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Based on Naegele's rule (last menstrual period + 280 days). For information only: it does not replace the assessment of a doctor or midwife."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cálculo basado en la regla de Naegele (última menstruación + 280 días). Herramienta informativa: no sustituye la valoración de un médico o una matrona."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calcul basé sur la règle de Naegele (dernières règles + 280 jours). Outil informatif : il ne remplace pas l'avis d'un médecin ou d'une sage-femme."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cálculo baseado na regra de Naegele (última menstruação + 280 dias). Ferramenta informativa: não substitui a avaliação de um médico ou de uma obstetriz."
           }
         }
       }
     },
     "DPP": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ET"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "EDD"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FPP"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DPA"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DPP"
           }
         }
       }
     },
     "Data": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datum"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Date"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data"
           }
         }
       }
     },
     "Data da epoca gestazionale": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datum aus Schwangerschaftswoche"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Date from gestational age"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha a partir de la edad gestacional"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date selon l'âge gestationnel"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data a partir da idade gestacional"
           }
         }
       }
     },
     "Data di riferimento": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bezugsdatum"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Reference date"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha de referencia"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date de référence"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data de referência"
           }
         }
       }
     },
     "Data presunta del parto": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errechneter Geburtstermin"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Expected delivery date"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha probable de parto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date prévue d'accouchement"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data provável do parto"
           }
         }
       }
     },
     "Epoca gestazionale": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwangerschaftswoche"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Gestational age"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edad gestacional"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Âge gestationnel"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idade gestacional"
           }
         }
       }
     },
     "Epoca gestazionale a una data": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwangerschaftswoche an einem Datum"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Gestational age at a date"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edad gestacional en una fecha"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Âge gestationnel à une date"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idade gestacional em uma data"
           }
         }
       }
     },
     "Epoca gestazionale oggi": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwangerschaftswoche heute"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Gestational age today"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edad gestacional hoy"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Âge gestationnel aujourd'hui"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idade gestacional hoje"
           }
         }
       }
     },
     "Giorni": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tage"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Days"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Días"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jours"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dias"
           }
         }
       }
     },
     "Giorni al termine": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tage bis zum Termin"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Days to term"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Días para el término"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jours avant le terme"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dias até o termo"
           }
         }
       }
     },
     "Giorni oltre il termine": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tage nach dem Termin"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Days past term"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Días después del término"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jours après le terme"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dias após o termo"
           }
         }
       }
     },
     "Gravidanza": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwangerschaft"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Pregnancy"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Embarazo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grossesse"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gravidez"
           }
         }
       }
     },
     "Inserisci data": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datum eingeben"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Enter date"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introducir fecha"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisir la date"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserir data"
           }
         }
       }
     },
     "Inserisci il primo giorno dell'ultima mestruazione oppure la data presunta del parto.": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib den ersten Tag der letzten Periode oder den errechneten Geburtstermin ein."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Enter the first day of the last menstrual period or the expected delivery date."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce el primer día de la última menstruación o la fecha probable de parto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisissez le premier jour des dernières règles ou la date prévue d'accouchement."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insira o primeiro dia da última menstruação ou a data provável do parto."
           }
         }
       }
     },
     "Inserisci la data dell'ultima mestruazione o la data presunta del parto per usare i calcoli.": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib das Datum der letzten Periode oder den errechneten Geburtstermin ein, um die Berechnungen zu nutzen."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Enter the last menstrual period or the expected delivery date to use the calculations."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce la fecha de la última menstruación o la fecha probable de parto para usar los cálculos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisissez la date des dernières règles ou la date prévue d'accouchement pour utiliser les calculs."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insira a data da última menstruação ou a data provável do parto para usar os cálculos."
           }
         }
       }
     },
     "La gravidanza non è ancora iniziata": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Schwangerschaft hat noch nicht begonnen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The pregnancy has not started yet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El embarazo aún no ha comenzado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La grossesse n'a pas encore commencé"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gravidez ainda não começou"
           }
         }
       }
     },
     "Nessuna gravidanza": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Schwangerschaft"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "No pregnancy"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún embarazo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune grossesse"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma gravidez"
           }
         }
       }
     },
     "Non iniziata": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht begonnen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Not started"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No iniciado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas commencée"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não iniciada"
           }
         }
       }
     },
     "Oggi": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Today"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoy"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aujourd'hui"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoje"
           }
         }
       }
     },
     "Oltre il termine": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übertragen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Post-term"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Postérmino"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Après terme"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pós-termo"
           }
         }
       }
     },
     "Prima dell'inizio": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vor Beginn"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Before start"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes del inicio"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avant le début"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes do início"
           }
         }
       }
     },
     "Riepilogo della gravidanza": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwangerschaftsübersicht"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Pregnancy summary"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumen del embarazo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résumé de la grossesse"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumo da gravidez"
           }
         }
       }
@@ -319,60 +1063,204 @@
     },
     "Seleziona": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auswählen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Select"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecionar"
           }
         }
       }
     },
     "Settimane": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wochen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Weeks"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semanas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semaines"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semanas"
           }
         }
       }
     },
     "Tipo di data": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datumsart"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Date type"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo de fecha"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type de date"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo de data"
           }
         }
       }
     },
     "UM": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LP"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "LMP"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FUM"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DDR"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DUM"
           }
         }
       }
     },
     "Ultima mestruazione": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Periode"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Last menstrual period"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última menstruación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernières règles"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última menstruação"
           }
         }
       }
     },
     "settimane + giorni": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wochen + Tage"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "weeks + days"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "semanas + días"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "semaines + jours"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "semanas + dias"
           }
         }
       }

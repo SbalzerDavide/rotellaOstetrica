@@ -1,0 +1,31 @@
+{
+  "start_pregnancy": "Última menstruación",
+  "delivery_date": "Fecha de parto",
+  "date_type": {
+    "lastMestruation": "Última menstruación",
+    "expectedDelivery": "Fecha probable de parto"
+  },
+  "first_step": {
+    "title": "Tipo de fecha",
+    "description": "Selecciona el tipo de fecha"
+  },
+  "second_step": {
+    "title": "Fecha",
+    "description": "Introduce la fecha"
+  },
+  "weeks_from_date": {
+    "title": "Calcular la edad gestacional en una fecha"
+  },
+  "date_from_weeks": {
+    "title": "Calcular la fecha a partir de la edad gestacional"
+  },
+  "pregnancy_summary": {
+    "title": "Resumen del embarazo"
+  },
+  "calculator": "Calculadora",
+  "weeks": "Semanas",
+  "days": "Días",
+  "select_date": "Selecciona una fecha",
+  "calculations": "Cálculos",
+  "reset": "Restablecer"
+}

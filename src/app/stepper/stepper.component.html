@@ -42,7 +42,7 @@
           <div class="card flex">
             <p-datepicker
               #inputDateDatepicker
-              placeholder="Select a date"
+              [placeholder]="'select_date' | transloco"
               readonlyInput
               (onSelect)="selectDate()"
               [(ngModel)]="inputDate"
@@ -59,7 +59,7 @@
           <p-fieldset [legend]="'weeks_from_date.title' | transloco">
             <div class="flex items-center justify-between gap-6">
               <p-datepicker
-                placeholder="Select a date"
+                [placeholder]="'select_date' | transloco"
                 readonlyInput
                 [inputStyle]="{ width: '8rem' }"
                 (onSelect)="selectDateWeeksFromdate()"

@@ -10,7 +10,8 @@
     "description": "Seleziona il tipo di data"
   },
   "second_step": {
-    "title": "Data"
+    "title": "Data",
+    "description": "Inserisci la data"
   },
   "weeks_from_date": {
     "title": "Calcola l'epoca gestazionale da una data"
@@ -21,5 +22,10 @@
   "pregnancy_summary": {
     "title": "Riepilogo della gravidanza"
   },
-  "calculator": "Calcolatore"
+  "calculator": "Calcolatore",
+  "weeks": "Settimane",
+  "days": "Giorni",
+  "select_date": "Seleziona una data",
+  "calculations": "Calcoli",
+  "reset": "Azzera"
 }

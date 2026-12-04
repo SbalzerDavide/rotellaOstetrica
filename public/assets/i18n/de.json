@@ -1,0 +1,31 @@
+{
+  "start_pregnancy": "Letzte Periode",
+  "delivery_date": "Geburtstermin",
+  "date_type": {
+    "lastMestruation": "Letzte Periode",
+    "expectedDelivery": "Errechneter Geburtstermin"
+  },
+  "first_step": {
+    "title": "Datumsart",
+    "description": "Wähle die Art des Datums"
+  },
+  "second_step": {
+    "title": "Datum",
+    "description": "Gib das Datum ein"
+  },
+  "weeks_from_date": {
+    "title": "Schwangerschaftswoche an einem Datum berechnen"
+  },
+  "date_from_weeks": {
+    "title": "Datum aus Schwangerschaftswoche berechnen"
+  },
+  "pregnancy_summary": {
+    "title": "Schwangerschaftsübersicht"
+  },
+  "calculator": "Rechner",
+  "weeks": "Wochen",
+  "days": "Tage",
+  "select_date": "Datum auswählen",
+  "calculations": "Berechnungen",
+  "reset": "Zurücksetzen"
+}

@@ -20,7 +20,7 @@ xcodebuild -project RotellaOstetrica.xcodeproj -scheme RotellaOstetrica \
 - `Model/PregnancyCalculator.swift` — regola di Naegele (UM + 280 giorni), epoca gestazionale, trimestri. Lavora a giorni di calendario, così il cambio d'ora non sposta i risultati.
 - `Model/PregnancyStore.swift` — stato osservabile, salvato in `UserDefaults`.
 - `Views/` — `TabView` (Gravidanza, Calcoli), sheet per la scelta della data.
-- `Localizable.xcstrings` — italiano (lingua sorgente) e inglese.
+- `Localizable.xcstrings` — italiano (lingua sorgente), inglese, spagnolo, francese, tedesco e portoghese (Brasile).
 
 ## Liquid Glass
 Il vetro è usato solo nel livello di navigazione e controllo, mai sul contenuto:

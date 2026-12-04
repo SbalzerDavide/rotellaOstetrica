@@ -1,0 +1,31 @@
+{
+  "start_pregnancy": "Dernières règles",
+  "delivery_date": "Terme",
+  "date_type": {
+    "lastMestruation": "Dernières règles",
+    "expectedDelivery": "Date prévue d'accouchement"
+  },
+  "first_step": {
+    "title": "Type de date",
+    "description": "Choisissez le type de date"
+  },
+  "second_step": {
+    "title": "Date",
+    "description": "Saisissez la date"
+  },
+  "weeks_from_date": {
+    "title": "Calculer l'âge gestationnel à une date"
+  },
+  "date_from_weeks": {
+    "title": "Calculer la date selon l'âge gestationnel"
+  },
+  "pregnancy_summary": {
+    "title": "Résumé de la grossesse"
+  },
+  "calculator": "Calculatrice",
+  "weeks": "Semaines",
+  "days": "Jours",
+  "select_date": "Choisissez une date",
+  "calculations": "Calculs",
+  "reset": "Réinitialiser"
+}

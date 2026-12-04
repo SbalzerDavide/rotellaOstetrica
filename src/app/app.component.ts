@@ -4,6 +4,7 @@ import { StepperComponent } from './stepper/stepper.component';
 import { PregnancyDateService } from './services/pregnancy-date.service';
 import { ResultCardComponent } from './result-card/result-card.component';
 import { AccordionStepperComponent } from "./accordion-stepper/accordion-stepper.component";
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-root',
@@ -11,7 +12,8 @@ import { AccordionStepperComponent } from "./accordion-stepper/accordion-stepper
     ButtonModule,
     // StepperComponent,
     ResultCardComponent,
-    AccordionStepperComponent
+    AccordionStepperComponent,
+    TranslocoPipe,
 ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
