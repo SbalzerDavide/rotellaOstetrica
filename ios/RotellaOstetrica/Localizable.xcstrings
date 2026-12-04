@@ -1,0 +1,382 @@
+{
+  "sourceLanguage": "it",
+  "strings": {
+    "%lld settimane e %lld giorni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld weeks and %2$lld days"
+          }
+        }
+      }
+    },
+    "0": {
+      "shouldTranslate": false
+    },
+    "1° trimestre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1st trimester"
+          }
+        }
+      }
+    },
+    "2° trimestre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2nd trimester"
+          }
+        }
+      }
+    },
+    "3° trimestre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3rd trimester"
+          }
+        }
+      }
+    },
+    "40 sett.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "40 wks"
+          }
+        }
+      }
+    },
+    "Azzera": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset"
+          }
+        }
+      }
+    },
+    "Azzerare i dati della gravidanza?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset pregnancy data?"
+          }
+        }
+      }
+    },
+    "Calcoli": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calculations"
+          }
+        }
+      }
+    },
+    "Calcolo basato sulla regola di Naegele (ultima mestruazione + 280 giorni). Strumento informativo: non sostituisce la valutazione di un medico o di un'ostetrica.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Based on Naegele's rule (last menstrual period + 280 days). For information only: it does not replace the assessment of a doctor or midwife."
+          }
+        }
+      }
+    },
+    "DPP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EDD"
+          }
+        }
+      }
+    },
+    "Data": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date"
+          }
+        }
+      }
+    },
+    "Data da epoca gestazionale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date from gestational age"
+          }
+        }
+      }
+    },
+    "Data di riferimento": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reference date"
+          }
+        }
+      }
+    },
+    "Data presunta del parto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expected delivery date"
+          }
+        }
+      }
+    },
+    "Epoca gestazionale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestational age"
+          }
+        }
+      }
+    },
+    "Epoca gestazionale a una data": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestational age at a date"
+          }
+        }
+      }
+    },
+    "Epoca gestazionale oggi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestational age today"
+          }
+        }
+      }
+    },
+    "Giorni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Days"
+          }
+        }
+      }
+    },
+    "Giorni al termine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Days to term"
+          }
+        }
+      }
+    },
+    "Giorni oltre il termine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Days past term"
+          }
+        }
+      }
+    },
+    "Gravidanza": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pregnancy"
+          }
+        }
+      }
+    },
+    "Inserisci data": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter date"
+          }
+        }
+      }
+    },
+    "Inserisci il primo giorno dell'ultima mestruazione oppure la data presunta del parto.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the first day of the last menstrual period or the expected delivery date."
+          }
+        }
+      }
+    },
+    "Inserisci la data dell'ultima mestruazione o la data presunta del parto per usare i calcoli.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the last menstrual period or the expected delivery date to use the calculations."
+          }
+        }
+      }
+    },
+    "La gravidanza non è ancora iniziata": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The pregnancy has not started yet"
+          }
+        }
+      }
+    },
+    "Nessuna gravidanza": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pregnancy"
+          }
+        }
+      }
+    },
+    "Non iniziata": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not started"
+          }
+        }
+      }
+    },
+    "Oggi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      }
+    },
+    "Oltre il termine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Post-term"
+          }
+        }
+      }
+    },
+    "Prima dell'inizio": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before start"
+          }
+        }
+      }
+    },
+    "Riepilogo della gravidanza": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pregnancy summary"
+          }
+        }
+      }
+    },
+    "Rotella Ostetrica": {
+      "shouldTranslate": false
+    },
+    "Seleziona": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select"
+          }
+        }
+      }
+    },
+    "Settimane": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weeks"
+          }
+        }
+      }
+    },
+    "Tipo di data": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date type"
+          }
+        }
+      }
+    },
+    "UM": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LMP"
+          }
+        }
+      }
+    },
+    "Ultima mestruazione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last menstrual period"
+          }
+        }
+      }
+    },
+    "settimane + giorni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "weeks + days"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

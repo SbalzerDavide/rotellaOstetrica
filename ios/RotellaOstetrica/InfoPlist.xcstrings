@@ -1,0 +1,14 @@
+{
+  "sourceLanguage" : "it",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Rotella Ostetrica" } },
+        "it" : { "stringUnit" : { "state" : "new", "value" : "Rotella Ostetrica" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
