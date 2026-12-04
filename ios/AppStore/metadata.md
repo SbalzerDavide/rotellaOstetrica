@@ -25,7 +25,7 @@ Calcolatore della gravidanza
 
 **Testo promozionale (170)**
 ```
-Calcola in un attimo epoca gestazionale e data presunta del parto partendo dall'ultima mestruazione. Semplice, veloce e senza raccolta di dati.
+Calcola in un attimo epoca gestazionale e data presunta del parto partendo dall'ultima mestruazione. Semplice, veloce e senza account.
 ```
 
 **Descrizione (4000)**
@@ -44,12 +44,13 @@ CALCOLI RAPIDI
 • Data corrispondente a un'epoca gestazionale (es. quando si arriva a 37+0)
 
 PRIVATA PER SCELTA
-• Nessun account, nessuna pubblicità, nessun tracciamento
-• I dati restano solo sul tuo dispositivo
+• Nessun account e nessun tracciamento
+• La data che inserisci resta solo sul tuo dispositivo
+• Gratuita grazie a un piccolo banner pubblicitario non personalizzato
 
 PENSATA PER IOS
 • Design nativo Liquid Glass, modalità scura, testo dinamico e VoiceOver
-• Disponibile in italiano e inglese
+• Disponibile in italiano, inglese, spagnolo, francese, tedesco e portoghese
 
 Il calcolo si basa sulla regola di Naegele (ultima mestruazione + 280 giorni). Rotella Ostetrica è uno strumento informativo e non sostituisce la valutazione di un medico o di un'ostetrica.
 ```
@@ -75,7 +76,7 @@ Pregnancy due date calculator
 
 **Promotional text (170)**
 ```
-Instantly calculate gestational age and the estimated due date from the last menstrual period. Simple, fast, and no data collected.
+Instantly calculate gestational age and the estimated due date from the last menstrual period. Simple, fast, and no account needed.
 ```
 
 **Description (4000)**
@@ -94,12 +95,13 @@ QUICK CALCULATIONS
 • The date matching a given gestational age (e.g. when you reach 37+0)
 
 PRIVATE BY DESIGN
-• No account, no ads, no tracking
-• Your data never leaves your device
+• No account and no tracking
+• The date you enter never leaves your device
+• Free, supported by a small non-personalized banner ad
 
 BUILT FOR IOS
 • Native Liquid Glass design, Dark Mode, Dynamic Type and VoiceOver
-• Available in Italian and English
+• Available in Italian, English, Spanish, French, German and Portuguese
 
 Calculations use Naegele's rule (last menstrual period + 280 days). Rotella Ostetrica is for information only and does not replace the assessment of a doctor or midwife.
 ```
@@ -126,3 +128,14 @@ In `screenshots/<lingua>/<dispositivo>/`, già nelle dimensioni richieste: caric
 | `it/ipad`, `en/ipad` | iPad 13" | 2064 × 2752 |
 
 Gli screenshot senza cornice sono in `screenshots/raw/`. Per rigenerarli: `ios/AppStore/make_screenshots.sh`.
+
+## Intestazione e risultati della ricerca (iOS 27)
+
+In `creative/<lingua>/`, PNG senza trasparenza. In App Store Connect → pagina della versione → sezione con le schede "Intestazione" e "Risultati della ricerca": carica un file per scheda e per lingua.
+
+| File | Scheda | Dimensione | Area sicura (x, y, l × a) |
+|---|---|---|---|
+| `header.png` | Intestazione | 3840 × 1646 (21:9) | 1097, 493, 1646 × 661 |
+| `search.png` | Risultati della ricerca | 3840 × 2560 (3:2) | 836, 765, 2168 × 1030 |
+
+Icona e frase stanno nell'area sicura; i telefoni ai lati dell'intestazione sono decorativi e possono essere tagliati. Verifica con l'anteprima di App Store Connect prima di inviare. Per rigenerarli: `ios/AppStore/make_screenshots.sh` (oppure `tools/creative.swift` da solo, vedi lo script).

@@ -7,7 +7,8 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 - ✅ Scheda dell'app creata su App Store Connect
 - ✅ Manifesto privacy (`PrivacyInfo.xcprivacy`) e dichiarazione sulla crittografia nella build
 - ✅ Avviso "strumento informativo" nell'app (linea guida 1.4.1 per le app mediche)
-- ✅ Build **1.0 (2)** caricata: è quella da inviare in revisione (la build 1 non ha l'ultima correzione del formato data)
+- ✅ Build **1.0 (2)** caricata, senza pubblicità
+- 👤 Build **1.0 (3)** con pubblicità (ID AdMob reali già impostati): da archiviare e caricare
 
 ## 2. Privacy policy e pagina di supporto
 - ✅ Pagine pronte in `docs/` (`index.html` supporto, `privacy.html` privacy), in italiano e inglese
@@ -29,9 +30,19 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 - 👤 Stato di commerciante DSA (Business → Conformità DSA): obbligatorio per l'UE, decisione tua
 - 👤 Informazioni per la revisione: contatto e note (testo pronto in `review.md`)
 
+## 4b. Pubblicità (AdMob)
+- ✅ SDK Google Mobile Ads 13.13 con consenso GDPR (UMP), banner in basso, annunci non personalizzati, nessuna richiesta ATT
+- ✅ Informativa privacy (`docs/privacy.html`), testi dello store (`metadata.md`) e risposte ai questionari (`review.md`) aggiornati
+- ✅ App AdMob "Rotella Ostetrica" (iOS, `ca-app-pub-7196526664587641~2045994540`) e unità **Banner in basso** (`ca-app-pub-7196526664587641/5862996805`), già nelle impostazioni Release
+- 👤 Dopo l'uscita sullo store: AdMob → App → Rotella Ostetrica → **Aggiungi store**, per avviare la revisione di AdMob (fino ad allora la pubblicazione di annunci è limitata)
+- ✅ Messaggio GDPR "Rotella Ostetrica — consenso pubblicità iOS" pubblicato (6 lingue, pulsante "Non acconsento" attivo, URL privacy impostato)
+- ✅ Classificazione massima dei contenuti degli annunci **G** (solo per questa app)
+- 👤 `app-ads.txt`: AdMob lo cerca nella radice del dominio del sito sviluppatore indicato sullo store (vedi sotto)
+- 👤 App Store Connect: aggiorna descrizione e testo promozionale, **Privacy dell'app** (vedi `review.md`), classificazione per età ("Pubblicità: Sì"), poi carica la build **1.0 (3)**
+
 ## 5. Invio
 - 👤 (Consigliato) Prova la build 2 su TestFlight con il tuo iPhone
-- 👤 Pagina versione 1.0 → Build → seleziona **1.0 (2)** → "Aggiungi per la revisione" → Invia
+- 👤 Pagina versione 1.0 → Build → seleziona **1.0 (3)** → "Aggiungi per la revisione" → Invia
 - Tempi tipici di revisione: 24–48 ore
 
 ## Prossime versioni

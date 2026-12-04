@@ -3,6 +3,7 @@ import SwiftUI
 
 struct PregnancyView: View {
     @Environment(PregnancyStore.self) private var store
+    @Environment(AdsManager.self) private var ads
     @State private var isPickingDate = {
         #if DEBUG
         // Screenshot automation: -screenshotShowDatePicker YES
@@ -55,6 +56,16 @@ struct PregnancyView: View {
 
                 if let lmp = store.lastMenstrualPeriod, let edd = store.deliveryDate {
                     SummarySection(lastMenstrualPeriod: lmp, deliveryDate: edd, today: today)
+                }
+
+                if ads.privacyOptionsRequired {
+                    Section {
+                        Button("Preferenze sulla privacy") {
+                            Task { await ads.presentPrivacyOptions() }
+                        }
+                    } footer: {
+                        Text("Gestisci il consenso per la pubblicità.")
+                    }
                 }
             }
             .navigationTitle("Rotella Ostetrica")
@@ -184,5 +195,5 @@ private struct GestationalAgeHeader: View {
 #Preview {
     let store = PregnancyStore(defaults: UserDefaults(suiteName: "preview")!)
     store.setReferenceDate(Calendar.current.date(byAdding: .day, value: -88, to: .now)!)
-    return PregnancyView().environment(store)
+    return PregnancyView().environment(store).environment(AdsManager())
 }

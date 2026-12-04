@@ -17,6 +17,7 @@ xcodebuild -project $IOS/RotellaOstetrica.xcodeproj -scheme RotellaOstetrica -co
   -destination 'generic/platform=iOS Simulator' -derivedDataPath $WORK/dd build -quiet
 APP=$WORK/dd/Build/Products/Debug-iphonesimulator/RotellaOstetrica.app
 swiftc -O $HERE/tools/frame.swift -o $WORK/frame
+swiftc -O $HERE/tools/creative.swift -o $WORK/creative
 
 mkdir -p $RAW
 for name in iphone ipad; do
@@ -31,7 +32,7 @@ for name in iphone ipad; do
     shoot() {
       local file=$1 appearance=$2; shift 2
       xcrun simctl ui $sim appearance $appearance
-      xcrun simctl launch --terminate-running-process $sim $BID -AppleLanguages "($lang)" -AppleLocale $LOC -lastMenstrualPeriod "$LMP" "$@" >/dev/null
+      xcrun simctl launch --terminate-running-process $sim $BID -AppleLanguages "($lang)" -AppleLocale $LOC -lastMenstrualPeriod "$LMP" -hideAds YES "$@" >/dev/null
       sleep 4
       xcrun simctl io $sim screenshot "$RAW/${name}_${lang}_${file}.png" >/dev/null 2>&1
     }
@@ -64,5 +65,21 @@ for dev in iphone ipad; do for lang in it en; do
     $WORK/frame $src[1] $HERE/screenshots/$lang/$dev/0$n.png "${CAP[${lang}_$n]}" $dark $pad
   done
 done; done
+
+# Immagini per intestazione della scheda (21:9) e risultati di ricerca (3:2), iOS 27
+typeset -A ART
+ART=(
+  it_header "La rotella ostetrica, sempre in tasca"
+  it_search "Epoca gestazionale e data del parto in un attimo"
+  en_header "The pregnancy wheel, always in your pocket"
+  en_search "Gestational age and due date in seconds"
+)
+ICON=$IOS/RotellaOstetrica/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+for lang in it en; do
+  mkdir -p $HERE/creative/$lang
+  for kind in header search; do
+    $WORK/creative $kind $ICON $RAW/iphone_${lang}_1_summary.png $RAW/iphone_${lang}_3_tools.png $HERE/creative/$lang/$kind.png "${ART[${lang}_$kind]}"
+  done
+done
 rm -rf $WORK
-echo "Screenshot pronti in $HERE/screenshots"
+echo "Screenshot pronti in $HERE/screenshots, intestazione e ricerca in $HERE/creative"

@@ -74,4 +74,5 @@ struct ToolsView: View {
 #Preview {
     ToolsView {}
         .environment(PregnancyStore(defaults: UserDefaults(suiteName: "preview")!))
+        .environment(AdsManager())
 }
