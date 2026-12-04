@@ -11,7 +11,6 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 
 ## 2. Privacy policy e pagina di supporto
 - ✅ Pagine pronte in `docs/` (`index.html` supporto, `privacy.html` privacy), in italiano e inglese
-- 👤 Sostituisci `SUPPORT_EMAIL` in `docs/index.html` e `docs/privacy.html` con l'indirizzo che vuoi rendere pubblico
 - 👤 Fai push e attiva GitHub Pages: repo → Settings → Pages → Branch `main`, cartella `/docs`
   - URL risultanti: `https://sbalzerdavide.github.io/rotellaOstetrica/` e `.../privacy.html`
   - Con un repo privato, GitHub Pages richiede un piano a pagamento: in alternativa pubblica le due pagine altrove e aggiorna gli URL in `metadata.md`
