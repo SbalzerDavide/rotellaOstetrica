@@ -31,16 +31,11 @@ struct ToolsView: View {
                         }
 
                         Section {
-                            Stepper(value: $store.targetWeeks, in: 0...45) {
-                                LabeledContent("Settimane") {
-                                    Text(store.targetWeeks, format: .number).monospacedDigit()
-                                }
+                            HStack(spacing: 0) {
+                                WheelColumn(title: "Settimane", selection: $store.targetWeeks, range: 0...45)
+                                WheelColumn(title: "Giorni", selection: $store.targetDays, range: 0...6)
                             }
-                            Stepper(value: $store.targetDays, in: 0...6) {
-                                LabeledContent("Giorni") {
-                                    Text(store.targetDays, format: .number).monospacedDigit()
-                                }
-                            }
+                            .listRowInsets(EdgeInsets(top: 0, leading: 8, bottom: 0, trailing: 8))
                             if let date = store.dateFromTargetAge {
                                 LabeledContent("Data") {
                                     Text(date, format: .dateTime.day().month(.wide).year())
@@ -66,8 +61,37 @@ struct ToolsView: View {
                     }
                 }
             }
+            .adBanner()
             .navigationTitle("Calcoli")
         }
+    }
+}
+
+/// Colonna a rotella con l'etichetta accanto al valore, come il selettore del Timer di iOS.
+private struct WheelColumn: View {
+    let title: LocalizedStringKey
+    @Binding var selection: Int
+    let range: ClosedRange<Int>
+
+    var body: some View {
+        HStack(spacing: 4) {
+            Picker(title, selection: $selection) {
+                ForEach(range, id: \.self) { value in
+                    Text(value, format: .number)
+                        .monospacedDigit()
+                        .tag(value)
+                }
+            }
+            .pickerStyle(.wheel)
+            .labelsHidden()
+            .frame(width: 64, height: 150)
+            .clipped()
+
+            Text(title)
+                .font(.body.weight(.semibold))
+                .fixedSize()
+        }
+        .frame(maxWidth: .infinity)
     }
 }
 

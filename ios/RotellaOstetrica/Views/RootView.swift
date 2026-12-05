@@ -18,11 +18,9 @@ struct RootView: View {
         TabView(selection: $selection) {
             Tab("Gravidanza", systemImage: "heart.text.clipboard", value: .pregnancy) {
                 PregnancyView()
-                    .adBanner()
             }
             Tab("Calcoli", systemImage: "calendar.badge.clock", value: .tools) {
                 ToolsView { selection = .pregnancy }
-                    .adBanner()
             }
         }
         .tabBarMinimizeBehavior(.onScrollDown)

@@ -68,6 +68,7 @@ struct PregnancyView: View {
                     }
                 }
             }
+            .adBanner()
             .navigationTitle("Rotella Ostetrica")
             // Keep "today" correct while the app stays open across midnight.
             .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in
@@ -112,7 +113,6 @@ private struct SummarySection: View {
 
     var body: some View {
         let age = PregnancyCalculator.gestationalAge(lastMenstrualPeriod: lastMenstrualPeriod, on: today)
-        let daysToTerm = PregnancyCalculator.daysUntil(deliveryDate, from: today)
 
         Section {
             GestationalAgeHeader(age: age)
@@ -122,17 +122,6 @@ private struct SummarySection: View {
             }
             LabeledContent("Data presunta del parto") {
                 Text(deliveryDate, format: .dateTime.day().month(.abbreviated).year())
-            }
-            LabeledContent(daysToTerm >= 0 ? "Giorni al termine" : "Giorni oltre il termine") {
-                Text(abs(daysToTerm), format: .number)
-                    .monospacedDigit()
-                    .contentTransition(.numericText())
-            }
-            LabeledContent("Settimane") {
-                Text(max(age.weeks, 0), format: .number).monospacedDigit()
-            }
-            LabeledContent("Giorni") {
-                Text(max(age.days, 0), format: .number).monospacedDigit()
             }
         } header: {
             Text("Riepilogo della gravidanza")

@@ -9,6 +9,7 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 - ✅ Avviso "strumento informativo" nell'app (linea guida 1.4.1 per le app mediche)
 - ✅ Build **1.0 (2)** caricata, senza pubblicità
 - ✅ Build **1.0 (3)** con pubblicità caricata il 5 dicembre 2026
+- ✅ Build **1.0 (4)** caricata il 5 dicembre 2026: riepilogo semplificato, rotelle settimane/giorni in Calcoli, banner che non copre più le preferenze privacy
 
 ## 2. Privacy policy e pagina di supporto
 - ✅ Pagine pronte in `docs/` (`index.html` supporto, `privacy.html` privacy), in italiano e inglese
@@ -42,7 +43,7 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 
 ## 5. Invio
 - 👤 (Consigliato) Prova la build 2 su TestFlight con il tuo iPhone
-- 👤 Pagina versione 1.0 → Build → seleziona **1.0 (3)** → "Aggiungi per la revisione" → Invia
+- 👤 Pagina versione 1.0 → Build → seleziona **1.0 (4)** → "Aggiungi per la revisione" → Invia
 - Tempi tipici di revisione: 24–48 ore
 
 ## Prossime versioni
