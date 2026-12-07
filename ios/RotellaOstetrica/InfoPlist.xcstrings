@@ -42,6 +42,48 @@
           }
         }
       }
+    },
+    "NSUserTrackingUsageDescription" : {
+      "comment" : "Privacy - Tracking Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Kennung wird nur verwendet, um dir relevantere Werbung zu zeigen. Dein Schwangerschaftsdatum wird nie weitergegeben."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your identifier is only used to show you more relevant ads. Your pregnancy date is never shared."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu identificador solo se usa para mostrarte anuncios más relevantes. La fecha del embarazo nunca se comparte."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre identifiant sert uniquement à vous montrer des publicités plus pertinentes. La date de grossesse n'est jamais partagée."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Il tuo identificativo serve solo a mostrarti annunci più pertinenti. La data della gravidanza non viene mai condivisa."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seu identificador é usado apenas para mostrar anúncios mais relevantes. A data da gravidez nunca é compartilhada."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

@@ -7,6 +7,8 @@
 	<string>$(GAD_APP_ID)</string>
 	<key>GADBannerAdUnitID</key>
 	<string>$(GAD_BANNER_UNIT_ID)</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>Il tuo identificativo serve solo a mostrarti annunci più pertinenti. La data della gravidanza non viene mai condivisa.</string>
 	<key>SKAdNetworkItems</key>
 	<array>
 		<dict>

@@ -15,7 +15,7 @@ private struct AdBannerModifier: ViewModifier {
     func body(content: Content) -> some View {
         content.safeAreaInset(edge: .bottom, spacing: 0) {
             if ads.canShowAds, let unitID = ads.bannerUnitID {
-                AnchoredBanner(unitID: unitID)
+                AnchoredBanner(unitID: unitID, personalized: ads.trackingAuthorized)
             }
         }
     }
@@ -23,6 +23,7 @@ private struct AdBannerModifier: ViewModifier {
 
 private struct AnchoredBanner: View {
     let unitID: String
+    let personalized: Bool
     @State private var isLoaded = false
     @State private var width: CGFloat = 0
 
@@ -30,7 +31,7 @@ private struct AnchoredBanner: View {
         let size = largeAnchoredAdaptiveBanner(width: width).size
         ZStack {
             if width > 0 {
-                BannerViewContainer(unitID: unitID, adSize: largeAnchoredAdaptiveBanner(width: width), isLoaded: $isLoaded)
+                BannerViewContainer(unitID: unitID, personalized: personalized, adSize: largeAnchoredAdaptiveBanner(width: width), isLoaded: $isLoaded)
                     .frame(width: size.width, height: size.height)
             }
         }
@@ -45,6 +46,7 @@ private struct AnchoredBanner: View {
 
 private struct BannerViewContainer: UIViewRepresentable {
     let unitID: String
+    let personalized: Bool
     let adSize: AdSize
     @Binding var isLoaded: Bool
 
@@ -54,7 +56,7 @@ private struct BannerViewContainer: UIViewRepresentable {
         let banner = BannerView(adSize: adSize)
         banner.adUnitID = unitID
         banner.delegate = context.coordinator
-        banner.load(Self.request())
+        banner.load(Self.request(personalized: personalized))
         return banner
     }
 
@@ -62,12 +64,14 @@ private struct BannerViewContainer: UIViewRepresentable {
         // Nuova larghezza (rotazione, iPad multitasking): ricarica con la misura giusta.
         guard !isAdSizeEqualToSize(size1: banner.adSize, size2: adSize) else { return }
         banner.adSize = adSize
-        banner.load(Self.request())
+        banner.load(Self.request(personalized: personalized))
     }
 
-    /// Solo annunci non personalizzati.
-    private static func request() -> Request {
+    /// Annunci non personalizzati se l'utente non ha consentito il tracciamento.
+    /// Nell'UE/SEE la personalizzazione dipende anche dal consenso GDPR, che l'SDK legge da solo.
+    private static func request(personalized: Bool) -> Request {
         let request = Request()
+        guard !personalized else { return request }
         let extras = Extras()
         extras.additionalParameters = ["npa": "1"]
         request.register(extras)

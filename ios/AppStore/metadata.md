@@ -44,9 +44,9 @@ CALCOLI RAPIDI
 • Data corrispondente a un'epoca gestazionale (es. quando si arriva a 37+0)
 
 PRIVATA PER SCELTA
-• Nessun account e nessun tracciamento
+• Nessun account, nessuna registrazione
 • La data che inserisci resta solo sul tuo dispositivo
-• Gratuita grazie a un piccolo banner pubblicitario non personalizzato
+• Gratuita grazie a un piccolo banner pubblicitario
 
 PENSATA PER IOS
 • Design nativo Liquid Glass, modalità scura, testo dinamico e VoiceOver
@@ -95,9 +95,9 @@ QUICK CALCULATIONS
 • The date matching a given gestational age (e.g. when you reach 37+0)
 
 PRIVATE BY DESIGN
-• No account and no tracking
+• No account, no sign-up
 • The date you enter never leaves your device
-• Free, supported by a small non-personalized banner ad
+• Free, supported by a small banner ad
 
 BUILT FOR IOS
 • Native Liquid Glass design, Dark Mode, Dynamic Type and VoiceOver

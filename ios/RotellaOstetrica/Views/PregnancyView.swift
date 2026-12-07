@@ -129,7 +129,7 @@ private struct SummarySection: View {
     }
 }
 
-private struct GestationalAgeHeader: View {
+struct GestationalAgeHeader: View {
     let age: GestationalAge
 
     private var progress: Double {

@@ -1,8 +1,11 @@
+import Combine
 import SwiftUI
 
 struct ToolsView: View {
     @Environment(PregnancyStore.self) private var store
     var onSetReference: () -> Void
+    @State private var today = Date.now
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         @Bindable var store = store
@@ -11,6 +14,18 @@ struct ToolsView: View {
             Group {
                 if store.hasPregnancy {
                     List {
+                        if let deliveryDate = store.deliveryDate {
+                            Section {
+                                if let age = store.gestationalAge(on: today) {
+                                    GestationalAgeHeader(age: age)
+                                }
+                                LabeledContent("Data presunta del parto") {
+                                    Text(deliveryDate, format: .dateTime.day().month(.wide).year())
+                                        .font(.headline)
+                                }
+                            }
+                        }
+
                         Section {
                             DatePicker("Data", selection: $store.targetDate, displayedComponents: .date)
                             if let age = store.gestationalAge(on: store.targetDate) {
@@ -63,6 +78,13 @@ struct ToolsView: View {
             }
             .adBanner()
             .navigationTitle("Calcoli")
+            // Keep "today" correct while the app stays open across midnight.
+            .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in
+                today = .now
+            }
+            .onChange(of: scenePhase) { _, phase in
+                if phase == .active { today = .now }
+            }
         }
     }
 }
