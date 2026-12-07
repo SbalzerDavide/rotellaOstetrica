@@ -64,18 +64,26 @@ final class AdsManager {
     }
 
     /// Mostra la richiesta di sistema una sola volta; le volte successive restituisce la scelta salvata.
-    /// iOS mostra la richiesta solo con l'app attiva, quindi si aspetta che lo diventi.
+    /// iOS ignora la richiesta (restituendo `.notDetermined` senza mostrarla) se l'app non è attiva
+    /// o se un'altra schermata si sta ancora chiudendo, come il modulo GDPR: si aspetta e si riprova.
     @MainActor
     private func requestTrackingAuthorization() async -> ATTrackingManager.AuthorizationStatus {
-        guard ATTrackingManager.trackingAuthorizationStatus == .notDetermined else {
-            return ATTrackingManager.trackingAuthorizationStatus
+        for _ in 0..<3 {
+            guard ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { break }
+            try? await Task.sleep(for: .seconds(1))
+            await waitUntilActive()
+            let status = await ATTrackingManager.requestTrackingAuthorization()
+            if status != .notDetermined { return status }
         }
-        if UIApplication.shared.applicationState != .active {
-            for await _ in NotificationCenter.default.notifications(named: UIApplication.didBecomeActiveNotification) {
-                break
-            }
-        }
-        return await ATTrackingManager.requestTrackingAuthorization()
+        return ATTrackingManager.trackingAuthorizationStatus
+    }
+
+    @MainActor
+    private func waitUntilActive() async {
+        // La sequenza si registra subito, così non si perde una notifica arrivata durante il controllo.
+        let becameActive = NotificationCenter.default.notifications(named: UIApplication.didBecomeActiveNotification)
+        guard UIApplication.shared.applicationState != .active else { return }
+        for await _ in becameActive { return }
     }
 
     func presentPrivacyOptions() async {
