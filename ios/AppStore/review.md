@@ -16,7 +16,7 @@ L'app usa Google AdMob e chiede il permesso di tracciamento (ATT): annunci perso
 | Diagnostica | Dati sulle prestazioni | Pubblicità di terze parti, Analisi | No | No |
 | Diagnostica | Altri dati diagnostici | Pubblicità di terze parti, Analisi | No | No |
 
-- **Tracciamento**: "Sì" (richiesto da Apple con la revisione del 7 dicembre 2026, Guideline 5.1.2(i)). L'app chiede il permesso ATT dopo il modulo GDPR e prima di avviare AdMob; senza "Consenti" gli annunci restano non personalizzati (`npa=1`). Anche il manifesto privacy dell'app dichiara `NSPrivacyTracking = true`.
+- **Tracciamento**: "Sì" (richiesto da Apple con la revisione del 7 dicembre 2026, Guideline 5.1.2(i)). L'app chiede il permesso ATT alla prima apertura, prima del modulo GDPR e prima di avviare AdMob; senza "Consenti" gli annunci restano non personalizzati (`npa=1`). Anche il manifesto privacy dell'app dichiara `NSPrivacyTracking = true`.
 
 ## Classificazione per età (Informazioni sull'app → Classificazione per età)
 Rispondi **No / Nessuno** a tutte le domande (violenza, contenuti sessuali, linguaggio, gioco d'azzardo, droghe, contenuti medici/trattamenti, contenuti generati dagli utenti, chat, accesso web libero…), **tranne "Pubblicità": Sì** (l'app mostra un banner AdMob). Il risultato resta 4+; in AdMob imposta la classificazione massima dei contenuti degli annunci su "G" (vedi checklist).
@@ -42,7 +42,7 @@ Già dichiarata nella build (`ITSAppUsesNonExemptEncryption = NO`): non ti verr�
 ```
 Rotella Ostetrica is a pregnancy date calculator (Naegele's rule: LMP + 280 days). No login. The app shows a Google AdMob banner at the bottom of the screen.
 
-App Tracking Transparency: the system permission request ("Allow Rotella Ostetrica to track your activity...") appears on first launch, before the Google Mobile Ads SDK is started and before any ad is requested. In the EU/EEA/UK the Google GDPR consent form appears first, and the ATT request follows immediately after it is closed; in other regions the ATT request is the first thing shown. Ads are personalized only if the user taps "Allow"; otherwise they are requested as non-personalized. "Privacy preferences" on the Pregnancy screen reopens the GDPR form (EU/EEA/UK only). The pregnancy date stays on the device and is never sent to the ad network.
+App Tracking Transparency: the system permission request ("Allow Rotella Ostetrica to track your activity...") is the first thing shown on first launch, before the Google Mobile Ads SDK is started and before any ad is requested. In the EU/EEA/UK the Google GDPR consent form follows it. Ads are personalized only if the user taps "Allow"; otherwise they are requested as non-personalized. "Privacy preferences" on the Pregnancy screen reopens the GDPR form (EU/EEA/UK only). The pregnancy date stays on the device and is never sent to the ad network.
 
 How to test:
 1. On the "Pregnancy" tab, tap the date row and pick a last menstrual period date (e.g. about 5 months ago), then confirm.

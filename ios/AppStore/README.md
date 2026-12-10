@@ -13,6 +13,7 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 - ✅ Build **1.0 (5)** caricata il 5 dicembre 2026: in Calcoli anche epoca gestazionale di oggi e data presunta del parto
 - ✅ Build **1.0 (6)** caricata il 7 dicembre 2026: richiesta di tracciamento (ATT) dopo il modulo GDPR
 - ✅ Build **1.0 (7)** caricata il 7 dicembre 2026: la richiesta ATT ora compare anche subito dopo il modulo GDPR (nella 6 iOS la ignorava)
+- ✅ Build **1.0 (8)** caricata il 10 dicembre 2026: la richiesta ATT compare all'apertura, prima del modulo GDPR (nella 7 iOS la scartava ancora)
 
 ## 2. Privacy policy e pagina di supporto
 - ✅ Pagine pronte in `docs/` (`index.html` supporto, `privacy.html` privacy), in italiano e inglese
@@ -37,7 +38,7 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 ## 4b. Pubblicità (AdMob)
 - ✅ SDK Google Mobile Ads 13.13 con consenso GDPR (UMP), banner in basso
 - ✅ Richiesta ATT dopo il modulo GDPR (Apple ha rifiutato la 1.0 (3) il 7 dicembre 2026, Guideline 5.1.2(i)): annunci personalizzati solo con "Consenti", altrimenti `npa=1`; `NSPrivacyTracking = true` nel manifesto
-- 👤 App Store Connect → **Privacy dell'app**: segna i dati usati per il tracciamento come in `review.md`, aggiorna descrizione (`metadata.md`) e **Note per la revisione** (testo nuovo in `review.md`), poi invia la build **1.0 (7)** (la 6 è stata inviata il 7 dicembre: va sostituita con la 7 dopo averla provata su TestFlight)
+- 👤 App Store Connect → **Privacy dell'app**: segna i dati usati per il tracciamento come in `review.md`, aggiorna descrizione (`metadata.md`) e **Note per la revisione** (testo nuovo in `review.md`), poi invia la build **1.0 (8)** (la 6 è stata inviata il 7 dicembre: va sostituita con la 8 dopo averla provata su TestFlight)
 - ✅ Informativa privacy (`docs/privacy.html`), testi dello store (`metadata.md`) e risposte ai questionari (`review.md`) aggiornati
 - ✅ App AdMob "Rotella Ostetrica" (iOS, `ca-app-pub-7196526664587641~2045994540`) e unità **Banner in basso** (`ca-app-pub-7196526664587641/5862996805`), già nelle impostazioni Release
 - 👤 Dopo l'uscita sullo store: AdMob → App → Rotella Ostetrica → **Aggiungi store**, per avviare la revisione di AdMob (fino ad allora la pubblicazione di annunci è limitata)
@@ -48,7 +49,7 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 
 ## 5. Invio
 - 👤 (Consigliato) Prova la build 2 su TestFlight con il tuo iPhone
-- 👤 Pagina versione 1.0 → Build → seleziona **1.0 (7)** → "Aggiungi per la revisione" → Invia
+- 👤 Pagina versione 1.0 → Build → seleziona **1.0 (8)** → "Aggiungi per la revisione" → Invia
 - Tempi tipici di revisione: 24–48 ore
 
 ## Prossime versioni
