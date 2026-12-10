@@ -16,7 +16,7 @@ L'app usa Google AdMob e chiede il permesso di tracciamento (ATT): annunci perso
 | Diagnostica | Dati sulle prestazioni | Pubblicità di terze parti, Analisi | No | No |
 | Diagnostica | Altri dati diagnostici | Pubblicità di terze parti, Analisi | No | No |
 
-- **Tracciamento**: "Sì" (richiesto da Apple con la revisione del 7 dicembre 2026, Guideline 5.1.2(i)). L'app chiede il permesso ATT alla prima apertura, prima del modulo GDPR e prima di avviare AdMob; senza "Consenti" gli annunci restano non personalizzati (`npa=1`). Anche il manifesto privacy dell'app dichiara `NSPrivacyTracking = true`.
+- **Tracciamento**: "Sì" (richiesto da Apple con la revisione del 7 dicembre 2026, Guideline 5.1.2(i)). L'app chiede il permesso ATT alla prima apertura, prima del modulo GDPR e prima di avviare AdMob; senza "Consenti" gli annunci restano non personalizzati (`npa=1`). Il manifesto privacy dell'app resta `NSPrivacyTracking = false`: con `true` Apple vuole almeno un dominio in `NSPrivacyTrackingDomains` (ITMS-91064 sulle build 6–8), e iOS bloccherebbe quei domini a chi nega il tracciamento, cioè anche gli annunci non personalizzati.
 
 ## Classificazione per età (Informazioni sull'app → Classificazione per età)
 Rispondi **No / Nessuno** a tutte le domande (violenza, contenuti sessuali, linguaggio, gioco d'azzardo, droghe, contenuti medici/trattamenti, contenuti generati dagli utenti, chat, accesso web libero…), **tranne "Pubblicità": Sì** (l'app mostra un banner AdMob). Il risultato resta 4+; in AdMob imposta la classificazione massima dei contenuti degli annunci su "G" (vedi checklist).
