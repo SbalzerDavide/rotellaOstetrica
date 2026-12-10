@@ -38,7 +38,7 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 ## 4b. Pubblicità (AdMob)
 - ✅ SDK Google Mobile Ads 13.13 con consenso GDPR (UMP), banner in basso
 - ✅ Richiesta ATT dopo il modulo GDPR (Apple ha rifiutato la 1.0 (3) il 7 dicembre 2026, Guideline 5.1.2(i)): annunci personalizzati solo con "Consenti", altrimenti `npa=1`; `NSPrivacyTracking = true` nel manifesto
-- 👤 App Store Connect → **Privacy dell'app**: segna i dati usati per il tracciamento come in `review.md`, aggiorna descrizione (`metadata.md`) e **Note per la revisione** (testo nuovo in `review.md`), poi invia la build **1.0 (8)** (la 6 è stata inviata il 7 dicembre: va sostituita con la 8 dopo averla provata su TestFlight)
+- 👤 App Store Connect → **Privacy dell'app**: segna i dati usati per il tracciamento come in `review.md`, aggiorna descrizione (`metadata.md`) e **Note per la revisione** (testo nuovo in `review.md`), poi invia la build **1.0 (8)** (inviata il 10 dicembre 2026 al posto della 6)
 - ✅ Informativa privacy (`docs/privacy.html`), testi dello store (`metadata.md`) e risposte ai questionari (`review.md`) aggiornati
 - ✅ App AdMob "Rotella Ostetrica" (iOS, `ca-app-pub-7196526664587641~2045994540`) e unità **Banner in basso** (`ca-app-pub-7196526664587641/5862996805`), già nelle impostazioni Release
 - 👤 Dopo l'uscita sullo store: AdMob → App → Rotella Ostetrica → **Aggiungi store**, per avviare la revisione di AdMob (fino ad allora la pubblicazione di annunci è limitata)
