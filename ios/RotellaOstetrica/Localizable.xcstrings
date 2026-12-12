@@ -582,6 +582,108 @@
         }
       }
     },
+    "Fonti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuentes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fontes"
+          }
+        }
+      }
+    },
+    "Fonti e metodo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources and method"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellen und Methode"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuentes y método"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources et méthode"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fontes e método"
+          }
+        }
+      }
+    },
+    "Fonti e metodo di calcolo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources and calculation method"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellen und Berechnungsmethode"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuentes y método de cálculo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources et méthode de calcul"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fontes e método de cálculo"
+          }
+        }
+      }
+    },
     "Gestisci il consenso per la pubblicità.": {
       "localizations": {
         "de": {
@@ -786,6 +888,74 @@
         }
       }
     },
+    "L'epoca gestazionale è il tempo trascorso dal primo giorno dell'ultima mestruazione, espresso in settimane compiute più giorni (per esempio 12+3).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestational age is the time since the first day of the last menstrual period, in completed weeks plus days (for example 12+3)."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Schwangerschaftsalter ist die Zeit seit dem ersten Tag der letzten Menstruation, in vollendeten Wochen plus Tagen (zum Beispiel 12+3)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La edad gestacional es el tiempo transcurrido desde el primer día de la última menstruación, en semanas completas más días (por ejemplo 12+3)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'âge gestationnel est le temps écoulé depuis le premier jour des dernières règles, en semaines révolues plus jours (par exemple 12+3)."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A idade gestacional é o tempo desde o primeiro dia da última menstruação, em semanas completas mais dias (por exemplo 12+3)."
+          }
+        }
+      }
+    },
+    "La data presunta del parto è il primo giorno dell'ultima mestruazione più 280 giorni (40 settimane), secondo la regola di Naegele.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The expected delivery date is the first day of the last menstrual period plus 280 days (40 weeks), following Naegele's rule."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der errechnete Geburtstermin ist der erste Tag der letzten Menstruation plus 280 Tage (40 Wochen), nach der Naegele-Regel."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La fecha probable de parto es el primer día de la última menstruación más 280 días (40 semanas), según la regla de Naegele."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La date prévue d'accouchement correspond au premier jour des dernières règles plus 280 jours (40 semaines), selon la règle de Naegele."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A data provável do parto é o primeiro dia da última menstruação mais 280 dias (40 semanas), segundo a regra de Naegele."
+          }
+        }
+      }
+    },
     "La gravidanza non è ancora iniziata": {
       "localizations": {
         "de": {
@@ -816,6 +986,74 @@
           "stringUnit": {
             "state": "translated",
             "value": "A gravidez ainda não começou"
+          }
+        }
+      }
+    },
+    "Le date sono stime. Un'ecografia, soprattutto nel primo trimestre, può correggere la data presunta del parto. L'app non sostituisce il parere del medico o dell'ostetrica.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dates are estimates. An ultrasound, especially in the first trimester, may correct the expected delivery date. This app does not replace the advice of your doctor or midwife."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Daten sind Schätzungen. Ein Ultraschall, besonders im ersten Trimester, kann den errechneten Geburtstermin korrigieren. Die App ersetzt nicht den Rat deiner Ärztin, deines Arztes oder deiner Hebamme."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las fechas son estimaciones. Una ecografía, sobre todo en el primer trimestre, puede corregir la fecha probable de parto. La app no sustituye el consejo de tu médico o matrona."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les dates sont des estimations. Une échographie, surtout au premier trimestre, peut corriger la date prévue d'accouchement. L'app ne remplace pas l'avis de votre médecin ou de votre sage-femme."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As datas são estimativas. Um ultrassom, principalmente no primeiro trimestre, pode corrigir a data provável do parto. O app não substitui a orientação do seu médico ou obstetriz."
+          }
+        }
+      }
+    },
+    "Metodo di calcolo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calculation method"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berechnungsmethode"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Método de cálculo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Méthode de calcul"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Método de cálculo"
           }
         }
       }
@@ -1193,6 +1431,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tipo de data"
+          }
+        }
+      }
+    },
+    "Trimestri: il primo va fino a 13+6, il secondo da 14+0 a 27+6, il terzo da 28+0. Da 42+0 la gravidanza è oltre il termine.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trimesters: the first lasts until 13+6, the second from 14+0 to 27+6, the third from 28+0. From 42+0 the pregnancy is post-term."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trimester: das erste dauert bis 13+6, das zweite von 14+0 bis 27+6, das dritte ab 28+0. Ab 42+0 ist die Schwangerschaft übertragen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trimestres: el primero llega hasta 13+6, el segundo de 14+0 a 27+6, el tercero desde 28+0. Desde 42+0 el embarazo es postérmino."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trimestres : le premier va jusqu'à 13+6, le deuxième de 14+0 à 27+6, le troisième à partir de 28+0. À partir de 42+0, la grossesse est prolongée."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trimestres: o primeiro vai até 13+6, o segundo de 14+0 a 27+6, o terceiro a partir de 28+0. A partir de 42+0 a gravidez é pós-termo."
           }
         }
       }

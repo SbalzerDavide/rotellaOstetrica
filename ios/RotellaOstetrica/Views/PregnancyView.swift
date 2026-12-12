@@ -67,6 +67,8 @@ struct PregnancyView: View {
                         Text("Gestisci il consenso per la pubblicità.")
                     }
                 }
+
+                SourcesSection()
             }
             .adBanner()
             .navigationTitle("Rotella Ostetrica")

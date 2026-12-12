@@ -44,6 +44,8 @@ Rotella Ostetrica is a pregnancy date calculator (Naegele's rule: LMP + 280 days
 
 App Tracking Transparency: the system permission request ("Allow Rotella Ostetrica to track your activity...") is the first thing shown on first launch, before the Google Mobile Ads SDK is started and before any ad is requested. In the EU/EEA/UK the Google GDPR consent form follows it. Ads are personalized only if the user taps "Allow"; otherwise they are requested as non-personalized. "Privacy preferences" on the Pregnancy screen reopens the GDPR form (EU/EEA/UK only). The pregnancy date stays on the device and is never sent to the ad network.
 
+Medical sources (Guideline 1.4.1): the "Sources and calculation method" row at the bottom of both the Pregnancy and the Calculations tabs opens a screen that explains every calculation (due date = first day of the last menstrual period + 280 days, Naegele's rule; gestational age in completed weeks + days; trimester boundaries; post-term from 42+0) and links to its sources: ACOG Committee Opinion No. 700 (Methods for Estimating the Due Date), ACOG Committee Opinion No. 579 (Definition of Term Pregnancy), the ACOG patient FAQ "How Your Fetus Grows During Pregnancy" and MedlinePlus "Gestational age".
+
 How to test:
 1. On the "Pregnancy" tab, tap the date row and pick a last menstrual period date (e.g. about 5 months ago), then confirm.
 2. The summary shows today's gestational age, trimester and due date.

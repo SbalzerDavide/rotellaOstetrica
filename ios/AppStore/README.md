@@ -14,7 +14,8 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 - ✅ Build **1.0 (6)** caricata il 7 dicembre 2026: richiesta di tracciamento (ATT) dopo il modulo GDPR
 - ✅ Build **1.0 (7)** caricata il 7 dicembre 2026: la richiesta ATT ora compare anche subito dopo il modulo GDPR (nella 6 iOS la ignorava)
 - ✅ Build **1.0 (8)** caricata il 10 dicembre 2026: la richiesta ATT compare all'apertura, prima del modulo GDPR (nella 7 iOS la scartava ancora); respinta come binario non valido (ITMS-91064, `NSPrivacyTracking = true` senza domini)
-- ✅ Build **1.0 (9)** caricata il 10 dicembre 2026: come la 8, con `NSPrivacyTracking = false`
+- ✅ Build **1.0 (9)** caricata il 10 dicembre 2026: come la 8, con `NSPrivacyTracking = false`; ATT superata, respinta l'11 dicembre per la Guideline 1.4.1 (mancano le fonti dei calcoli medici)
+- ✅ Build **1.0 (10)** caricata il 12 dicembre 2026: schermata "Fonti e metodo di calcolo" (ACOG, MedlinePlus) in fondo a Gravidanza e Calcoli
 
 ## 2. Privacy policy e pagina di supporto
 - ✅ Pagine pronte in `docs/` (`index.html` supporto, `privacy.html` privacy), in italiano e inglese
@@ -50,7 +51,7 @@ Stato al 4 dicembre 2026. ✅ fatto · 👤 da fare a mano (serve il tuo account
 
 ## 5. Invio
 - 👤 (Consigliato) Prova la build 2 su TestFlight con il tuo iPhone
-- 👤 Pagina versione 1.0 → Build → seleziona **1.0 (9)** → "Aggiungi per la revisione" → Invia
+- 👤 Pagina versione 1.0 → Build → seleziona **1.0 (10)** → "Aggiungi per la revisione" → Invia
 - Tempi tipici di revisione: 24–48 ore
 
 ## Prossime versioni

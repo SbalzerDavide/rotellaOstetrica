@@ -61,6 +61,8 @@ struct ToolsView: View {
                         } header: {
                             Text("Data da epoca gestazionale")
                         }
+
+                        SourcesSection()
                     }
                     .animation(.default, value: store.targetDate)
                     .animation(.default, value: store.targetWeeks)
