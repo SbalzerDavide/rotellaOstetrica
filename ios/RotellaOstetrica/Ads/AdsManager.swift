@@ -47,10 +47,8 @@ final class AdsManager {
         }
         #endif
 
-        // Apple: il permesso ATT va chiesto prima di raccogliere dati usati per il tracciamento.
-        // Si chiede subito, prima del modulo GDPR: chiesto mentre il modulo si chiude, iOS lo scarta.
-        trackingAuthorized = await requestTrackingAuthorization() == .authorized
-
+        // Prima il modulo GDPR (solo UE/SEE e Regno Unito), poi la richiesta ATT: Apple (5.1.1(iv))
+        // non vuole che il modulo chieda di nuovo il tracciamento a chi l'ha appena negato con ATT.
         do {
             try await consent.requestConsentInfoUpdate(with: parameters)
             try await ConsentForm.loadAndPresentIfRequired(from: nil)
@@ -58,6 +56,9 @@ final class AdsManager {
             // Senza rete o con un errore del modulo si usa il consenso già salvato, se c'è.
         }
         privacyOptionsRequired = consent.privacyOptionsRequirementStatus == .required
+
+        // Nessun annuncio (quindi nessun dato raccolto) prima della risposta ATT.
+        trackingAuthorized = await requestTrackingAuthorization() == .authorized
 
         if consent.canRequestAds {
             await MobileAds.shared.start()
@@ -70,7 +71,7 @@ final class AdsManager {
     /// o se un'altra schermata si sta ancora chiudendo: si aspetta e si riprova.
     @MainActor
     private func requestTrackingAuthorization() async -> ATTrackingManager.AuthorizationStatus {
-        for _ in 0..<3 {
+        for _ in 0..<5 {
             guard ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { break }
             try? await Task.sleep(for: .seconds(1))
             await waitUntilActive()
